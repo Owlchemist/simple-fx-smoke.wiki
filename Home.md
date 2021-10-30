@@ -1,6 +1,6 @@
 This wiki explains how other modders can add smoke fx to their own assets. I recommend using [_MayRequire_](#full-example) directly within the definition itself, as this in-line patching is easiest to do, and more lightweight to load.
 
-```
+```xml
 <comps>
 	<li MayRequire="owlchemist.simplefx.smoke2" Class="Flecker.CompProperties_Smoker" />
 </comps>
