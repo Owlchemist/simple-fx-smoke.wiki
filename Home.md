@@ -30,9 +30,9 @@ This is the bare minimum to get things smoking, assuming all the default values.
 # Built-in fleck defs
 
 The default, normal smoke def is _RimWorld.FleckDefOf.Smoke_, which is a vanilla fleckDef. Other options include:
-* Owl_Vapor: designed for food cooking fx
-* Owl_SmokeHeavy: designed for heavy industry
-* Owl_SmokeIndoors a subtle indoor smoker, like a brazier
+* **Owl_Vapor**: designed for food cooking fx
+* **Owl_SmokeHeavy**: designed for heavy industry
+* **Owl_SmokeIndoors**: a subtle indoor smoker, like a brazier
 
 (Owl_ prefix just to avoid defName collisions).
 You can of course define your own fleckDefs through the usual vanilla modding methods. Check the defs folder for some examples.
