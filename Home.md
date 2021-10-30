@@ -39,7 +39,7 @@ You can of course define your own fleckDefs through the usual vanilla modding me
 
 # Other examples
 
-```
+```xml
 <comps>
 	<li MayRequire="owlchemist.simplefx.smoke2" Class="Flecker.CompProperties_Smoker">
 		<fleckDef>Owl_Vapor</fleckDef>
@@ -49,7 +49,7 @@ You can of course define your own fleckDefs through the usual vanilla modding me
 <comps>
 ```
 
-```
+```xml
 <comps>
 	<li MayRequire="owlchemist.simplefx.smoke2" Class="Flecker.CompProperties_Smoker">
 		<fleckDef>Owl_SmokeHeavy</fleckDef>
@@ -61,7 +61,7 @@ You can of course define your own fleckDefs through the usual vanilla modding me
 # Full example
 If you're not familiar with MayRequire-based patching, here's what a full example of it would look like. Check the last part at the bottom. This is the bloomery from the Simple Chains: Steel mod:
 
-```
+```xml
 <Defs>
 	<ThingDef ParentName="BuildingBase">
 		<defName>Owl_Bloomery</defName>
