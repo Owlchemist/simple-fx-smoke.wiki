@@ -15,7 +15,7 @@ This is the bare minimum to get things smoking, assuming all the default values.
 
 * bool
   * **billsOnly** _(false)_ Only emit when bills are being worked on
-  * **alwaysSmoke** _(false)_ Always emit, not matter what. Otherwise, it's based on whether or not fuel/power is being used
+  * **alwaysSmoke** _(false)_ Always emit, no matter what. Otherwise, it's based on whether or not fuel/power is being used
 
 * Vector3
   * **particleOffset** _(0, 0, 0)_ Offset where smoke emits from
